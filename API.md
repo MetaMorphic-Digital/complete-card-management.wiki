@@ -109,7 +109,7 @@ async function placeCard(card, data = {})
 
 ### removeCard
 
-```
+```js
 /**
  * Removes a card from the scene
  * @param {Card | Cards} card

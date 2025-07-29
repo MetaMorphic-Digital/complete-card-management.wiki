@@ -1,7 +1,8 @@
 CCM provides a public-facing API in the global `ccm` namespace. This is loaded in prior to the `init` hook.
 
-* `ccm.canvas` and `ccm.apps` provide access to the classes used by the module, which can be extended and replaced if needed.
-* `ccm.api` exposes a number of functions which can be used by systems, modules, and macros and are detailed below.
+## ccm.api
+
+The following functions can all be accessed within the `ccm.api` namespace for use by systems, modules, and macros, e.g. `ccm.api.grid`
 
 ### grid
 
